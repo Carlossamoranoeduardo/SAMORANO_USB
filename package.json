@@ -1,16 +1,13 @@
-services:
-  - type: web
-    name: samorano-usb
-    runtime: node
-    plan: starter
-    buildCommand: npm install
-    startCommand: npm start
-    envVars:
-      - key: NODE_ENV
-        value: production
-      - key: DATA_DIR
-        value: /var/data
-    disk:
-      name: samorano-usb-dados
-      mountPath: /var/data
-      sizeGB: 1
+{
+  "name": "samorano-usb",
+  "version": "1.0.0",
+  "description": "Servidor do SAMORANO_USB",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "multer": "^2.5.0"
+  }
+}
