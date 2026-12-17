@@ -1,0 +1,6 @@
+node_modules/
+dados/
+.env
+*.bak
+*.tmp
+npm-debug.log*
